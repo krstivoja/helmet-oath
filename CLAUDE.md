@@ -12,6 +12,7 @@ A mod for VCMI (open-source Heroes of Might and Magic III engine). It adds the s
   - Expert, Archangels, 22 Boars killed: 1 Angel.
   - Expert, Archangels, 100 Arch Devils and 31 weak units killed: 15 Angels.
 - Applied to the official 1.8 mod list on 2026-12-23: https://github.com/vcmi/vcmi-mods-repository/pull/216 (says: not yet played on 1.8).
+- The maintainer asked for Redemption as a submod of New Skills Pack. Sent on 2026-12-23: https://github.com/vcmi-mods/new-skills-pack/pull/15. If it is merged, close the request above; later skill changes go to that pack too.
 - Scope for now: Castle only. Other towns come later.
 - NOT yet tested: VCMI 1.8, full army without a free slot, AI heroes with the skill.
 
