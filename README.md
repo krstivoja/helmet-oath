@@ -25,7 +25,7 @@ And those lifted by an Archangel's own hand do not rise as men at all.
 |---|---|---|---|
 | Basic | Pikemen | Pikemen | 5% |
 | Advanced | Swordsmen | Swordsmen | 10% |
-| Expert | Swordsmen | Angels | 15% |
+| Expert | Swordsmen | Angels | 12% |
 
 The rate is a maximum.
 An enemy with less health than the unit it becomes counts for less: a Boar has 25 health and an Angel 200, so it takes eight Boars to count as one.

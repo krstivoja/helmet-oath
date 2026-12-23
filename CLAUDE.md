@@ -5,15 +5,22 @@ A mod for VCMI (open-source Heroes of Might and Magic III engine). It adds the s
 ## Status
 - Config validates against the VCMI 1.7.5 and develop (1.8.0) JSON schemas.
 - Loads cleanly in VCMI 1.7.5 next to HotA (headless run, no errors from this mod).
-- Played once in VCMI 1.7.5 with HotA: Expert Redemption, 40 Archangels, 22 Boars killed, 1 Angel joined. Skill icon and text show correctly.
-- NOT yet played: Basic and Advanced, plain Angels instead of Archangels, large enemy stacks.
+- Play-tested in VCMI 1.7.5 with HotA, all results as the formula predicts (Expert was 15% then, now 12%):
+  - Basic, Angels, 25 Magogs killed: 1 Pikeman.
+  - Advanced, Angels, Halfling Grenadiers killed: 1 Swordsman.
+  - Expert, Angels only, 19 Battle Dwarves killed: 1 Swordsman.
+  - Expert, Archangels, 22 Boars killed: 1 Angel.
+  - Expert, Archangels, 100 Arch Devils and 31 weak units killed: 15 Angels.
+- Scope for now: Castle only. Other towns come later.
+- NOT yet tested: VCMI 1.8, full army without a free slot, AI heroes with the skill.
 
 ## Layout
 - `helmet-oath/`: the mod itself. The folder name is the mod ID; keep it lower-case.
-- `helmet-oath/Content/config/skill.json`: skill, texts, percentages (5/10/15).
+- `helmet-oath/Content/config/skill.json`: skill, texts, percentages (5/10/12).
 - `helmet-oath/Content/config/angels.json`: patches `core:angel` and `core:archangel`.
 - `repository.json`: mod list for the Launcher's "Additional repository" setting.
-- `tools/icons.py`: cuts `tools/icons-source.webp` into the 12 skill icons (needs Pillow).
+- `tools/icons.py`: puts `tools/icons-cutout.webp` on `tools/leather.png` and writes the 12 skill icons (needs Pillow).
+- `tools/icons-source.webp`: the original artwork on blue. The leather is our own generated texture; never copy textures from the game into this repo.
 
 ## How it works
 - The skill gives only `UNDEAD_RAISE_PERCENTAGE`.
@@ -36,7 +43,7 @@ A mod for VCMI (open-source Heroes of Might and Magic III engine). It adds the s
 - Necropolis buildings and artifacts that boost necromancy also raise the percentage.
 
 ## Testing in the game
-Install by dropping a zip of `helmet-oath/` named `helmet-oath.zip` on the Launcher, then start a new game. Chat cheats: `vcmiskill redemption 3`, `vcmiarchangel`. Leave one army slot free. `vcmiarmy archangel 10` fills every free slot, so merge the stacks before fighting. Battle Mode ends the game before units are raised, and `--testmap` crashes in VCMI 1.7.5, so test on a normal map. Logs: `VCMI_Client_log.txt`, `VCMI_Server_log.txt`.
+Install by dropping a zip of `helmet-oath/` named `helmet-oath.zip` on the Launcher, then start a new game. Chat cheats: `vcmiskill redemption 3`, `vcmiarchangel`. Leave one army slot free. `vcmiarmy archangel 10` fills every free slot, so merge the stacks before fighting. Battle Mode ends the game before units are raised, and `--testmap` crashes in VCMI 1.7.5, so test on a normal map. For a big battle use hotseat with Extra Options > Allow cheats: `vcmiarmy archDevil 25` on the second player's hero, then `vcmiteleport <x> <y>` next to it. Logs: `VCMI_Client_log.txt`, `VCMI_Server_log.txt`.
 
 ## Ideas for later
 - Similar skills for other towns: Rampart (Unicorns, Dendroids), Tower (Titans, Stone Golems), Inferno (Devils, Demons), Dungeon (Dragons, Troglodytes), Stronghold (Behemoths, Orcs), Fortress (Hydras, Lizardmen), Conflux (Phoenixes, Air Elementals).

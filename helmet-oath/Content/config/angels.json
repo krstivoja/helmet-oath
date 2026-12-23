@@ -75,7 +75,7 @@
 					"bonusType" : "UNDEAD_RAISE_PERCENTAGE",
 					"bonusSourceType" : "SECONDARY_SKILL",
 					"bonusSourceID" : "redemption",
-					"bonusMinValue" : 15
+					"bonusMinValue" : 12
 				} ]
 			}
 		}
