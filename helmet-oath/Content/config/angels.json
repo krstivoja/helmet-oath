@@ -64,9 +64,9 @@
 					"bonusMinValue" : 10
 				} ]
 			},
-			"redemptionCrusader" : {
+			"redemptionAngel" : {
 				"type" : "IMPROVED_NECROMANCY",
-				"subtype" : "crusader",
+				"subtype" : "angel",
 				"val" : 0,
 				"propagator" : "HERO",
 				"hidden" : true,
