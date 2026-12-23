@@ -11,6 +11,7 @@ A mod for VCMI (open-source Heroes of Might and Magic III engine). It adds the s
   - Expert, Angels only, 19 Battle Dwarves killed: 1 Swordsman.
   - Expert, Archangels, 22 Boars killed: 1 Angel.
   - Expert, Archangels, 100 Arch Devils and 31 weak units killed: 15 Angels.
+- Applied to the official 1.8 mod list on 2026-12-23: https://github.com/vcmi/vcmi-mods-repository/pull/216 (says: not yet played on 1.8).
 - Scope for now: Castle only. Other towns come later.
 - NOT yet tested: VCMI 1.8, full army without a free slot, AI heroes with the skill.
 
@@ -18,6 +19,7 @@ A mod for VCMI (open-source Heroes of Might and Magic III engine). It adds the s
 - `helmet-oath/`: the mod itself. The folder name is the mod ID; keep it lower-case.
 - `helmet-oath/Content/config/skill.json`: skill, texts, percentages (5/10/12).
 - `helmet-oath/Content/config/angels.json`: patches `core:angel` and `core:archangel`.
+- `screenshots/`: PNGs for the Launcher's Screenshots tab. The official list picks up every PNG in this folder by itself.
 - `repository.json`: mod list for the Launcher's "Additional repository" setting.
 - `tools/icons.py`: puts `tools/icons-cutout.webp` on `tools/leather.png` and writes the 12 skill icons (needs Pillow).
 - `tools/icons-source.webp`: the original artwork on blue. The leather is our own generated texture; never copy textures from the game into this repo.
