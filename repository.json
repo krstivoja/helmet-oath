@@ -1,0 +1,8 @@
+{
+	"availableMods" : {
+		"helmet-oath" : {
+			"mod" : "https://raw.githubusercontent.com/krstivoja/helmet-oath/main/helmet-oath/mod.json",
+			"download" : "https://github.com/krstivoja/helmet-oath/archive/refs/heads/main.zip"
+		}
+	}
+}

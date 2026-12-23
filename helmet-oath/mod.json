@@ -1,0 +1,11 @@
+{
+	"name" : "The Helmet Oath",
+	"description" : "New secondary skill for Castle heroes. With a surviving Angel in the army, fallen enemies put on the helmet and join you as Pikemen, Swordsmen or Crusaders.",
+	"author" : "Marko",
+	"version" : "1.0.0",
+	"modType" : "Skills",
+	"compatibility" : { "min" : "1.7.0" },
+	"changelog" : { "1.0.0" : [ "Initial release" ] },
+	"skills" : [ "config/skill.json" ],
+	"creatures" : [ "config/angels.json" ]
+}
