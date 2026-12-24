@@ -9,14 +9,14 @@ The mod does not include the game.
 
 ### From a zip file
 
-1. Download [the latest version](https://github.com/krstivoja/helmet-oath/archive/refs/heads/main.zip), or use the zip someone sent you. Do not unpack it.
+1. Download [the latest version](https://github.com/krstivoja/helmet-oath/releases/latest/download/helmet-oath.zip), or use the zip someone sent you. Do not unpack it.
 2. Open the VCMI Launcher.
 3. Drag the zip file onto the Launcher window.
 4. In **Mods**, check that **The Helmet Oath** has a green check mark. If not, select it and click **Enable**.
 5. Start a new game.
 
 The file name must be `helmet-oath.zip`, `helmet-oath-main.zip` or start with `helmet-oath.`, because the Launcher takes the mod's ID from it.
-Rename a file such as `helmet-oath-main (1).zip` first.
+Rename a file such as `helmet-oath (1).zip` first.
 If Safari unpacked the download, turn off "Open safe files after downloading" in its settings and download it again.
 
 ### From the Launcher, with updates

@@ -20,6 +20,7 @@ A mod for VCMI (open-source Heroes of Might and Magic III engine). It adds the s
 - `helmet-oath/`: the mod itself. The folder name is the mod ID; keep it lower-case.
 - `helmet-oath/Content/config/skill.json`: skill, texts, percentages (5/10/12).
 - `helmet-oath/Content/config/angels.json`: patches `core:angel` and `core:archangel`.
+- Releases: for each new version, run `git archive --format=zip -o helmet-oath.zip HEAD helmet-oath` and attach the file to a GitHub release tagged with the version. The README links to the newest release, and the file must be called `helmet-oath.zip`.
 - `screenshots/`: PNGs for the Launcher's Screenshots tab. The official list picks up every PNG in this folder by itself.
 - `repository.json`: mod list for the Launcher's "Additional repository" setting.
 - `tools/icons.py`: puts `tools/icons-cutout.webp` on `tools/leather.png` and writes the 12 skill icons (needs Pillow).
