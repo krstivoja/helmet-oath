@@ -2,6 +2,46 @@
 
 Adds the secondary skill **Redemption** to VCMI. Needs VCMI 1.7 or newer and Heroes III data files.
 
+## Install
+
+You need VCMI 1.7 or newer, already set up with your own Heroes III files.
+The mod does not include the game.
+
+### From a zip file
+
+1. Download [the latest version](https://github.com/krstivoja/helmet-oath/archive/refs/heads/main.zip), or use the zip someone sent you. Do not unpack it.
+2. Open the VCMI Launcher.
+3. Drag the zip file onto the Launcher window.
+4. In **Mods**, check that **The Helmet Oath** has a green check mark. If not, select it and click **Enable**.
+5. Start a new game.
+
+The file name must be `helmet-oath.zip`, `helmet-oath-main.zip` or start with `helmet-oath.`, because the Launcher takes the mod's ID from it.
+Rename a file such as `helmet-oath-main (1).zip` first.
+If Safari unpacked the download, turn off "Open safe files after downloading" in its settings and download it again.
+
+### From the Launcher, with updates
+
+1. In **Settings**, turn on **Additional repository** and enter `https://raw.githubusercontent.com/krstivoja/helmet-oath/main/repository.json`.
+2. In **Mods**, click **Reload repositories**.
+3. Select **The Helmet Oath** and click **Install**.
+
+### By hand
+
+Unpack the zip and copy the inner `helmet-oath` folder, the one with `mod.json` in it, into the VCMI `Mods` folder:
+
+- Windows: `Documents\My Games\vcmi\Mods`
+- macOS: `~/Library/Application Support/vcmi/Mods`
+- Linux: `~/.local/share/vcmi/Mods`
+
+Then enable the mod in the Launcher.
+
+### Use it in the game
+
+Play as Castle.
+Knights and Clerics can be offered Redemption when they level up.
+The hero needs an Angel or Archangel in the army, and it must survive the battle; without one, nobody joins.
+For multiplayer, every player needs the same version of the mod.
+
 ## The story
 
 Necromancers raise the dead as slaves.
