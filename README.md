@@ -42,6 +42,17 @@ Knights and Clerics can be offered Redemption when they level up.
 The hero needs an Angel or Archangel in the army, and it must survive the battle; without one, nobody joins.
 For multiplayer, every player needs the same version of the mod.
 
+### Try it quickly with cheats
+
+To see the skill without waiting for a level-up, select your hero on the map, press **Tab** to open the chat, and enter these one at a time:
+
+| Cheat | What it does |
+|---|---|
+| `vcmiskill redemption 3` | Gives the hero Expert Redemption. Use `2` for Advanced, `1` for Basic, or `0` to remove it. |
+| `vcmiarchangel` | Puts 5 Archangels in every empty army slot. |
+
+Merge the Archangels so that one army slot is empty, then win a battle with at least one of them still alive.
+
 ## The story
 
 Necromancers raise the dead as slaves.
